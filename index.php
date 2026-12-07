@@ -18,6 +18,7 @@ require __DIR__ . '/sections/header.php';
 require __DIR__ . '/sections/hero.php';
 require __DIR__ . '/sections/features.php';
 require __DIR__ . '/sections/pricing.php';
+require __DIR__ . '/sections/contact.php';
 ?>
 </main>
 <?php
