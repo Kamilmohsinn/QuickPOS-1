@@ -21,4 +21,5 @@ require __DIR__ . '/sections/pricing.php';
 ?>
 </main>
 <?php
+require __DIR__ . '/sections/footer.php';
 require __DIR__ . '/includes/foot.php';
