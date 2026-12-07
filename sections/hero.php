@@ -64,6 +64,16 @@
                     </div>
                 </div>
             </figure>
+
+            <div class="float-card float-sales" aria-hidden="true">
+                <span class="fc-label">Today's sales</span>
+                <span class="fc-value">Rs 84,230</span>
+                <span class="fc-trend">▲ 12% vs yesterday</span>
+            </div>
+            <div class="float-card float-stock" aria-hidden="true">
+                <span class="fc-badge">!</span>
+                <span><b>Low stock</b><br>Croissant · 6 left</span>
+            </div>
         </div>
     </div>
 </section>

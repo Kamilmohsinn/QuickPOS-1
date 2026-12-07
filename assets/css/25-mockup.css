@@ -48,7 +48,20 @@
 .pos-total .grand { color: var(--ink); font-weight: 800; font-size: 12.5px; }
 .pos-pay { margin-top: 8px; background: var(--brand-700); color: #fff; text-align: center; border-radius: 9px; padding: 8px; font-weight: 800; }
 
+.float-card {
+    position: absolute; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: .8rem 1rem; font-size: .85rem; border: 1px solid var(--line);
+}
+.float-sales { left: -1.5rem; bottom: -.5rem; display: flex; flex-direction: column; }
+.fc-label { color: var(--muted); font-weight: 600; }
+.fc-value { font-size: 1.25rem; font-weight: 800; }
+.fc-trend { color: var(--brand-600); font-weight: 700; font-size: .8rem; }
+.float-stock { right: -1rem; top: 44%; display: flex; align-items: center; gap: .6rem; line-height: 1.3; }
+.fc-badge { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-100); color: #9a5b00; font-weight: 800; flex: none; }
+
 @media (max-width: 1024px) {
     .hero-visual { max-width: 640px; margin-inline: auto; width: 100%; }
     .device { transform: none; }
+    .float-sales { left: 0; }
+    .float-stock { right: 0; }
 }
