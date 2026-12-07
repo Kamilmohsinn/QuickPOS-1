@@ -11,8 +11,11 @@ require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle = 'QuickPOS - Fast, simple Point of Sale for growing stores';
 
 require __DIR__ . '/includes/head.php';
+require __DIR__ . '/sections/header.php';
 ?>
 <main id="main">
+<?php
+?>
 </main>
 <?php
 require __DIR__ . '/includes/foot.php';
