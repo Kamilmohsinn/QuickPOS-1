@@ -10,6 +10,10 @@ require_once __DIR__ . '/includes/bootstrap.php';
 
 $pageTitle = 'QuickPOS - Fast, simple Point of Sale for growing stores';
 
+// Values from a failed contact submission (see contact.php).
+$contactErrors = flash_get('contact_errors', []);
+$contactOld    = flash_get('contact_old', ['name' => '', 'email' => '', 'message' => '']);
+
 require __DIR__ . '/includes/head.php';
 require __DIR__ . '/sections/header.php';
 ?>

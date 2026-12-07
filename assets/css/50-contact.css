@@ -23,7 +23,19 @@
 }
 .field textarea { resize: vertical; min-height: 130px; }
 .field input:focus, .field textarea:focus { outline: none; border-color: var(--brand-500); box-shadow: 0 0 0 4px var(--brand-100); }
+.field.has-error input, .field.has-error textarea { border-color: var(--danger); background: #fffafa; }
+.field.has-error input:focus, .field.has-error textarea:focus { box-shadow: 0 0 0 4px var(--danger-bg); }
+.field-error { color: var(--danger); font-size: .9rem; font-weight: 600; margin: .4rem 0 0; }
+.field-error::before { content: "⚠ "; }
+
+.form-alert {
+    background: var(--danger-bg); color: #8e1c1c; border: 1px solid #f5c2c2;
+    border-radius: 10px; padding: .8rem 1rem; margin-bottom: 1.25rem;
+}
+.form-alert p { margin: .3rem 0 0; }
 .form-note { color: var(--muted); font-size: .86rem; margin: .9rem 0 0; text-align: center; }
+
+.hp-field { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 
 @media (max-width: 820px) {
     .contact-grid { grid-template-columns: minmax(0, 1fr); }
