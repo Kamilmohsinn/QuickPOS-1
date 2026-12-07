@@ -3,6 +3,35 @@
     'use strict';
 
     var header = document.querySelector('.site-header');
+    var toggle = document.querySelector('.nav-toggle');
+    var nav = document.getElementById('site-nav');
+
+    // Mobile menu toggle
+    function closeMenu() {
+        if (!nav || !toggle) return;
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open menu');
+    }
+
+    if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+            var open = nav.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', String(open));
+            toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        });
+
+        // Close after choosing a link, or on Escape
+        nav.addEventListener('click', function (event) {
+            if (event.target.closest('a')) closeMenu();
+        });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') closeMenu();
+        });
+        window.addEventListener('resize', function () {
+            if (window.innerWidth > 820) closeMenu();
+        });
+    }
 
     // Header shadow once the page scrolls
     function onScroll() {

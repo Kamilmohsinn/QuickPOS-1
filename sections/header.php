@@ -12,6 +12,9 @@ $linkBase = $linkBase ?? '';
             <span class="brand-name">Quick<strong>POS</strong></span>
         </a>
 
+        <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
 
         <nav class="site-nav" id="site-nav" aria-label="Main">
             <ul>
