@@ -15,6 +15,7 @@ require __DIR__ . '/sections/header.php';
 ?>
 <main id="main">
 <?php
+require __DIR__ . '/sections/hero.php';
 ?>
 </main>
 <?php
