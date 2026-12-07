@@ -1,0 +1,18 @@
+<?php
+/**
+ * QuickPOS - Landing page.
+ * Each section lives in sections/ so it can be built on its own branch.
+ */
+
+declare(strict_types=1);
+
+require_once __DIR__ . '/includes/bootstrap.php';
+
+$pageTitle = 'QuickPOS - Fast, simple Point of Sale for growing stores';
+
+require __DIR__ . '/includes/head.php';
+?>
+<main id="main">
+</main>
+<?php
+require __DIR__ . '/includes/foot.php';

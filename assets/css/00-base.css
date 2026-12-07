@@ -1,0 +1,101 @@
+/* QuickPOS - design tokens, base styles, buttons and shared section layout
+   Palette: deep green brand, warm amber accent, slate neutrals */
+
+:root {
+    --brand-900: #063d2c;
+    --brand-700: #0b6e4f;
+    --brand-600: #0f8460;
+    --brand-500: #14a374;
+    --brand-100: #dcf5ea;
+    --brand-50:  #effaf5;
+    --accent:    #f5a524;
+    --accent-100:#fff1d6;
+
+    --ink:       #0f1c17;
+    --ink-2:     #3c4a44;
+    --muted:     #66756e;
+    --line:      #e2e9e5;
+    --surface:   #ffffff;
+    --bg:        #f7faf8;
+    --danger:    #c62828;
+    --danger-bg: #fdecec;
+
+    --radius-sm: 8px;
+    --radius:    14px;
+    --radius-lg: 22px;
+    --shadow-sm: 0 1px 2px rgba(6, 61, 44, .06), 0 2px 6px rgba(6, 61, 44, .05);
+    --shadow:    0 10px 30px -12px rgba(6, 61, 44, .25);
+    --shadow-lg: 0 30px 60px -20px rgba(6, 61, 44, .35);
+
+    --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --container: 1180px;
+    --header-h: 72px;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+body {
+    margin: 0;
+    font-family: var(--font);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--bg);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+img, svg { max-width: 100%; display: block; }
+a { color: var(--brand-700); }
+h1, h2, h3 { line-height: 1.15; margin: 0 0 .5em; letter-spacing: -.02em; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.6rem); font-weight: 800; }
+h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); font-weight: 800; }
+h3 { font-size: 1.2rem; font-weight: 700; }
+p  { margin: 0 0 1em; }
+
+.container {
+    width: 100%;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+.skip-link {
+    position: absolute; left: 1rem; top: -60px; z-index: 100;
+    background: var(--ink); color: #fff; padding: .6rem 1rem; border-radius: var(--radius-sm);
+}
+.skip-link:focus { top: 1rem; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+    min-height: 44px; padding: .7rem 1.3rem;
+    font: inherit; font-weight: 700; font-size: .98rem; text-decoration: none;
+    border-radius: 999px; border: 2px solid transparent; cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease, color .15s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--brand-700); color: #fff; box-shadow: 0 8px 20px -8px rgba(11, 110, 79, .7); }
+.btn-primary:hover { background: var(--brand-600); }
+.btn-outline { background: transparent; color: var(--brand-700); border-color: var(--brand-700); }
+.btn-outline:hover { background: var(--brand-50); }
+.btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line); }
+.btn-ghost:hover { border-color: var(--brand-500); color: var(--brand-700); }
+.btn-sm { min-height: 40px; padding: .45rem 1.1rem; font-size: .92rem; }
+.btn-lg { min-height: 52px; padding: .85rem 1.7rem; font-size: 1.04rem; }
+.btn-block { width: 100%; }
+
+/* ---------- Generic section ---------- */
+.section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.section-head { max-width: 680px; margin: 0 auto clamp(2rem, 5vw, 3.2rem); text-align: center; }
+.section-head p:last-child { color: var(--ink-2); font-size: 1.08rem; }
+.kicker { display: inline-block; color: var(--brand-700); font-weight: 800; text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; margin-bottom: .6rem; }
