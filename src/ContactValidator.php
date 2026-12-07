@@ -9,6 +9,7 @@
 declare(strict_types=1);
 
 const CONTACT_NAME_MAX    = 100;
+const CONTACT_MESSAGE_MIN = 10;
 const CONTACT_MESSAGE_MAX = 2000;
 
 /**
@@ -44,6 +45,8 @@ function validate_contact(array $input): array
     // Message
     if ($data['message'] === '') {
         $errors['message'] = 'Please enter a message.';
+    } elseif (mb_strlen($data['message']) < CONTACT_MESSAGE_MIN) {
+        $errors['message'] = 'Message must be at least ' . CONTACT_MESSAGE_MIN . ' characters.';
     } elseif (mb_strlen($data['message']) > CONTACT_MESSAGE_MAX) {
         $errors['message'] = 'Message must be ' . CONTACT_MESSAGE_MAX . ' characters or fewer.';
     }
