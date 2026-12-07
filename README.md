@@ -14,7 +14,7 @@ The work is planned in Jira (Scrum), built through a reviewed GitHub workflow, a
 |---|---|
 | **Group ID** | 1 |
 | **Member 1** | Kamil Mohsin – 22F-3713 – GitHub [Kamilmohsinn](https://github.com/Kamilmohsinn) |
-| **Member 2** | Insbaat Rehan – 22F-3656 |
+| **Member 2** | Insbaat Rehan – 22F-3656 – GitHub [InsbaatRehan](https://github.com/InsbaatRehan) |
 | **Jira project** | _link added after setup_ |
 | **Repository** | <https://github.com/Kamilmohsinn/QuickPOS-1> |
 
