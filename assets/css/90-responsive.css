@@ -1,0 +1,20 @@
+/* Small-screen refinements found during responsive QA (375px) */
+
+@media (max-width: 600px) {
+    /* Simplify the POS mockup so it stays legible on narrow screens */
+    .pos { grid-template-columns: 34px minmax(0, 1fr); min-height: 0; font-size: 10px; }
+    .pos-cart { display: none; }
+    .pos-side { gap: 9px; }
+    .pos-logo { width: 20px; height: 20px; }
+    .pos-ico { width: 16px; height: 16px; }
+    .pos-chip { display: none; }
+    .device { padding: 8px; border-radius: 18px; }
+    .float-card { position: static; margin-top: .75rem; }
+    .float-stock { display: none; }
+    .float-sales { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; }
+}
+
+@media (max-width: 380px) {
+    .footer-grid { grid-template-columns: minmax(0, 1fr); }
+    .brand-name { font-size: 1.15rem; }
+}
