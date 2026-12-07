@@ -1,0 +1,46 @@
+/* Epic 4: Pricing */
+
+.pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; align-items: stretch; }
+.plan {
+    position: relative; display: flex; flex-direction: column;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+    padding: 2rem 1.75rem; box-shadow: var(--shadow-sm);
+}
+.plan-featured {
+    background: linear-gradient(180deg, var(--brand-900), #0a5a41); color: #fff; border-color: transparent;
+    box-shadow: var(--shadow-lg); transform: translateY(-10px);
+}
+.plan-badge {
+    position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+    background: var(--accent); color: var(--ink); font-weight: 800; font-size: .78rem;
+    padding: .3rem .9rem; border-radius: 999px; white-space: nowrap;
+}
+.plan h3 { font-size: 1.35rem; }
+.plan-tagline { color: var(--muted); min-height: 3.2em; }
+.plan-featured .plan-tagline { color: #b9dccd; }
+.plan-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem; margin: .5rem 0 1.4rem; }
+.plan-price .currency { font-weight: 700; font-size: 1.1rem; }
+.plan-price .amount { font-size: 2.6rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; }
+.plan-price .period { color: var(--muted); font-weight: 600; }
+.plan-featured .plan-price .period { color: #b9dccd; }
+.plan-features { list-style: none; padding: 0; margin: 0 0 1.8rem; flex: 1; }
+.plan-features li { padding: .45rem 0 .45rem 1.8rem; position: relative; }
+.plan-features li::before {
+    content: ""; position: absolute; left: 0; top: .72rem; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--brand-100) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b6e4f' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 11px no-repeat;
+}
+.plan-featured .plan-features li::before { background-color: var(--accent); }
+.plan-featured .btn-primary { background: var(--accent); color: var(--ink); box-shadow: none; }
+.plan-featured .btn-primary:hover { background: #ffb940; }
+
+@media (max-width: 1024px) {
+    .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .pricing-grid .plan:last-child { grid-column: 1 / -1; }
+    .plan-featured { transform: none; }
+}
+
+@media (max-width: 600px) {
+    .pricing-grid { grid-template-columns: minmax(0, 1fr); }
+    .pricing-grid .plan:last-child { grid-column: auto; }
+    .plan-tagline { min-height: 0; }
+}
